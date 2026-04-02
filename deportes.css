@@ -1,0 +1,90 @@
+.contenedor {
+  padding: 40px;
+  background: #eef2f7;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #1e7e34; /* verde institucional */
+}
+
+/* BOTÓN */
+button {
+  padding: 10px 18px;
+  border: none;
+  background: #1e7e34;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #155d27;
+}
+
+/* CONTENEDOR DE CARDS */
+.cards-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD GRANDE */
+.card-grande {
+  width: 70%;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+  display: flex;
+  gap: 20px;
+}
+
+/* IMAGEN GRANDE */
+.card-img {
+  width: 40%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* CONTENIDO */
+.card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-content h2 {
+  margin: 0 0 10px;
+  color: #2c3e50;
+  font-size: 28px;
+}
+
+/* BADGE */
+.badge {
+  background: #1e7e34;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-bottom: 15px;
+  width: fit-content;
+}
+
+/* DESCRIPCIÓN */
+.card-content p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
